@@ -67,8 +67,7 @@ app/
     historial/page.tsx        # Historial del ciclo de auditoría
   layout.tsx                 # layout raíz: fuentes, metadata
   globals.css
-  icon.tsx                   # favicon dinámico (letra "Q" en verde QHG)
-  favicon.ico                 # favicon estático (fallback)
+  icon.tsx                   # favicon (letra "Q" en verde QHG), generado por Next.js
 
 components/
   ui/                        # Button, Card, Badge, ProgressBar
