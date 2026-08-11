@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Formato de lista de chequeo quirúrgico en blanco">
+  <rect width="800" height="1000" fill="#FDFDFC"/>
+  <rect x="0" y="0" width="800" height="1000" fill="none" stroke="#E2E2E2" stroke-width="2"/>
+  <rect x="40" y="36" width="200" height="28" fill="#EAEAEA"/>
+  <text x="50" y="55" font-family="Arial" font-size="16" fill="#6E6E6E">QHG · IPS Central</text>
+  <text x="400" y="90" font-family="Arial" font-size="24" font-weight="bold" fill="#14201C" text-anchor="middle">LISTA DE CHEQUEO QUIRÚRGICO</text>
+  <line x1="40" y1="112" x2="760" y2="112" stroke="#D8D8D8" stroke-width="2"/>
+
+  <text x="64" y="150" font-family="Arial" font-size="13" fill="#5B6B65">Nombre del paciente</text>
+  <rect x="64" y="158" width="400" height="34" fill="#FFFFFF" stroke="#CFCFCF"/>
+
+  <text x="64" y="250" font-family="Arial" font-size="13" fill="#5B6B65">Procedimiento programado</text>
+  <rect x="64" y="258" width="672" height="34" fill="#FFFFFF" stroke="#CFCFCF"/>
+
+  <text x="64" y="350" font-family="Arial" font-size="13" fill="#5B6B65">Sitio marcado</text>
+  <rect x="64" y="358" width="24" height="24" fill="#FFFFFF" stroke="#CFCFCF"/>
+  <text x="256" y="350" font-family="Arial" font-size="13" fill="#5B6B65">Consentimiento</text>
+  <rect x="256" y="358" width="24" height="24" fill="#FFFFFF" stroke="#CFCFCF"/>
+  <text x="448" y="350" font-family="Arial" font-size="13" fill="#5B6B65">Alergias</text>
+  <rect x="448" y="358" width="24" height="24" fill="#FFFFFF" stroke="#CFCFCF"/>
+
+  <text x="64" y="450" font-family="Arial" font-size="13" fill="#5B6B65">Conteo de gasas e instrumental</text>
+  <rect x="64" y="458" width="24" height="24" fill="#FFFFFF" stroke="#CFCFCF"/>
+
+  <text x="64" y="560" font-family="Arial" font-size="13" fill="#5B6B65">Hora de inicio</text>
+  <rect x="64" y="568" width="208" height="34" fill="#FFFFFF" stroke="#CFCFCF"/>
+
+  <line x1="40" y1="720" x2="760" y2="720" stroke="#EDEDED" stroke-width="2"/>
+  <text x="64" y="770" font-family="Arial" font-size="13" fill="#5B6B65">Firma enfermera circulante</text>
+  <rect x="64" y="780" width="320" height="100" fill="#FFFFFF" stroke="#CFCFCF" stroke-dasharray="4 4"/>
+  <text x="416" y="770" font-family="Arial" font-size="13" fill="#5B6B65">Firma cirujano responsable</text>
+  <rect x="416" y="780" width="320" height="100" fill="#FFFFFF" stroke="#CFCFCF" stroke-dasharray="4 4"/>
+</svg>
